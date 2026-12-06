@@ -12,7 +12,7 @@
 - 🔧 Background in **embedded systems** and **computer vision**
 - 🛡️ Currently building an AI-powered security system as my final year project
 - 🧠 Exploring how small language models run on everyday hardware (laptop CPU, edge devices)
-- 🎨 Freelance work in logo design and website customization
+
 
 ---
 
